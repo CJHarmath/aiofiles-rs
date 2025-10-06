@@ -1,0 +1,11 @@
+# Ignore large dataset files
+flight_data_2024.csv
+*.zip
+
+# Ignore generated data
+flight_splits/
+synthetic/
+
+# Keep this file and README
+!.gitignore
+!README.md

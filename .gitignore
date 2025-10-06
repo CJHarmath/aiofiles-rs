@@ -1,0 +1,71 @@
+# =============================================================================
+# Python
+# =============================================================================
+__pycache__/
+*.py[oc]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+wheels/
+.eggs/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# IPython
+.ipynb_checkpoints
+
+# =============================================================================
+# Rust
+# =============================================================================
+target/
+Cargo.lock
+**/*.rs.bk
+*.pdb
+
+# =============================================================================
+# Benchmark Data (Large Files)
+# =============================================================================
+# Original dataset (1.31 GB)
+benches/data/flight_data_2024.csv
+benches/data/flight_splits/
+
+# Keep synthetic data (it's small and generated)
+# benches/data/synthetic/
+
+# Benchmark output
+/tmp/*.txt
+
+# =============================================================================
+# IDE / Editor
+# =============================================================================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# =============================================================================
+# Build artifacts
+# =============================================================================
+*.whl
+.maturin/
+
+# =============================================================================
+# Charts (keep the generated PNG files - they're part of the README)
+# =============================================================================
+# Don't ignore these - they're checked into git:
+# !benchmark_results.png
+# !overhead_breakdown.png
